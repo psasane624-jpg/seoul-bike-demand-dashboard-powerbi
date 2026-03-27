@@ -1,0 +1,301 @@
+OrderID,OrderDate,Channel,Region,City,Category,Subcategory,UnitsSold,UnitPrice,Discount,SalesAmount,Cost
+1,2023-04-13,Instore,West,Bangalore,Office Supplies,Paper,16,4187,0.15,56943.2,40195.2
+2,2023-12-15,Online,South,Pune,Furniture,Chairs,16,4755,0.1,68472.0,45648.0
+3,2023-09-28,Instore,West,Bangalore,Office Supplies,Binders,6,3636,0.1,19634.4,13089.599999999999
+4,2023-04-17,Online,West,Hyderabad,Technology,Laptops,1,1159,0.0,1159.0,695.4
+5,2023-03-13,Instore,South,Hyderabad,Technology,Accessories,17,216,0.15,3121.2,2203.2
+6,2023-07-08,Online,North,Pune,Office Supplies,Paper,6,1260,0.15,6426.0,4536.0
+7,2023-01-21,Instore,East,Hyderabad,Furniture,Furnishings,3,899,0.0,2697.0,1618.1999999999998
+8,2023-04-13,Instore,South,Mumbai,Furniture,Furnishings,1,3527,0.1,3174.3,2116.2
+9,2023-05-02,Instore,South,Pune,Office Supplies,Storage,3,2095,0.05,5970.75,3771.0
+10,2023-08-03,Online,West,Mumbai,Technology,Laptops,10,1609,0.05,15285.5,9654.0
+11,2023-11-27,Online,South,Mumbai,Furniture,Furnishings,16,3006,0.05,45691.2,28857.6
+12,2023-03-29,Instore,North,Pune,Furniture,Tables,7,4331,0.0,30317.0,18190.2
+13,2023-04-10,Instore,East,Mumbai,Office Supplies,Storage,15,2974,0.1,40149.0,26765.999999999996
+14,2023-12-26,Instore,East,Pune,Office Supplies,Storage,17,1915,0.05,30927.25,19533.0
+15,2023-06-01,Instore,West,Hyderabad,Technology,Phones,1,3324,0.15,2825.4,1994.3999999999999
+16,2023-05-11,Instore,East,Bangalore,Technology,Laptops,13,1191,0.15,13160.55,9289.800000000001
+17,2023-05-30,Instore,East,Mumbai,Technology,Phones,18,835,0.05,14278.5,9018.0
+18,2023-11-05,Online,East,Mumbai,Technology,Accessories,5,316,0.05,1501.0,948.0
+19,2023-09-15,Instore,South,Mumbai,Furniture,Chairs,1,3049,0.15,2591.65,1829.3999999999999
+20,2023-12-10,Online,West,Hyderabad,Furniture,Chairs,1,3543,0.0,3543.0,2125.7999999999997
+21,2023-10-21,Instore,East,Hyderabad,Office Supplies,Paper,3,3347,0.05,9538.949999999999,6024.599999999999
+22,2023-07-11,Online,North,Pune,Office Supplies,Paper,14,1443,0.0,20202.0,12121.199999999999
+23,2023-10-04,Instore,West,Hyderabad,Office Supplies,Binders,5,3159,0.05,15005.25,9477.0
+24,2023-06-10,Instore,South,Hyderabad,Technology,Phones,5,2270,0.05,10782.5,6810.0
+25,2023-11-10,Instore,North,Hyderabad,Office Supplies,Storage,10,3930,0.05,37335.0,23580.0
+26,2023-01-22,Instore,West,Bangalore,Furniture,Furnishings,2,4792,0.15,8146.4,5750.4
+27,2023-09-10,Online,East,Hyderabad,Office Supplies,Storage,1,4200,0.0,4200.0,2520.0
+28,2023-08-24,Instore,North,Hyderabad,Technology,Phones,1,4113,0.1,3701.7000000000003,2467.7999999999997
+29,2023-12-11,Online,East,Mumbai,Technology,Laptops,2,2746,0.05,5217.4,3295.2
+30,2023-02-18,Instore,East,Mumbai,Office Supplies,Paper,10,1825,0.05,17337.5,10950.0
+31,2023-02-28,Online,West,Chennai,Technology,Laptops,18,1716,0.1,27799.2,18532.8
+32,2023-06-19,Online,West,Bangalore,Furniture,Chairs,4,3665,0.0,14660.0,8796.0
+33,2023-07-07,Online,East,Pune,Furniture,Furnishings,16,1771,0.05,26919.199999999997,17001.6
+34,2023-09-28,Online,North,Pune,Furniture,Chairs,13,2526,0.0,32838.0,19702.8
+35,2023-07-09,Online,East,Bangalore,Furniture,Chairs,16,928,0.05,14105.599999999999,8908.8
+36,2023-06-24,Online,West,Pune,Furniture,Chairs,9,4371,0.0,39339.0,23603.399999999998
+37,2023-02-20,Online,East,Chennai,Technology,Accessories,15,343,0.0,5145.0,3086.9999999999995
+38,2023-12-30,Instore,North,Hyderabad,Furniture,Furnishings,4,3836,0.1,13809.6,9206.4
+39,2023-02-24,Online,East,Hyderabad,Furniture,Tables,7,3494,0.05,23235.1,14674.800000000001
+40,2023-09-01,Online,North,Pune,Technology,Accessories,18,1153,0.15,17640.899999999998,12452.4
+41,2023-11-16,Online,South,Bangalore,Technology,Laptops,13,1391,0.05,17178.85,10849.800000000001
+42,2023-05-11,Online,West,Hyderabad,Office Supplies,Binders,5,3436,0.05,16321.0,10308.0
+43,2023-11-03,Online,North,Chennai,Furniture,Tables,17,710,0.1,10863.0,7242.0
+44,2023-05-15,Online,East,Delhi,Office Supplies,Storage,19,3123,0.05,56370.149999999994,35602.2
+45,2023-01-21,Online,South,Chennai,Office Supplies,Storage,7,3722,0.0,26054.0,15632.399999999998
+46,2023-11-25,Online,North,Bangalore,Office Supplies,Binders,8,1094,0.0,8752.0,5251.2
+47,2023-06-16,Instore,North,Pune,Furniture,Tables,17,1023,0.0,17391.0,10434.599999999999
+48,2023-10-01,Online,West,Pune,Office Supplies,Paper,13,2052,0.1,24008.4,16005.6
+49,2023-03-30,Instore,North,Delhi,Furniture,Furnishings,5,1450,0.1,6525.0,4350.0
+50,2023-11-12,Online,South,Pune,Technology,Phones,17,3686,0.0,62662.0,37597.2
+51,2023-01-14,Instore,West,Pune,Technology,Accessories,11,1553,0.15,14520.55,10249.8
+52,2023-08-30,Instore,West,Delhi,Furniture,Tables,4,4385,0.15,14909.0,10524.0
+53,2023-09-22,Instore,East,Mumbai,Furniture,Chairs,4,3975,0.1,14310.0,9540.0
+54,2023-12-12,Online,North,Pune,Furniture,Chairs,13,2979,0.15,32917.95,23236.199999999997
+55,2023-02-22,Online,North,Delhi,Technology,Phones,6,455,0.0,2730.0,1638.0
+56,2023-12-06,Instore,North,Delhi,Office Supplies,Binders,18,1215,0.0,21870.0,13122.0
+57,2023-04-02,Instore,East,Bangalore,Technology,Phones,11,4358,0.0,47938.0,28762.799999999996
+58,2023-09-21,Online,East,Mumbai,Furniture,Chairs,1,1833,0.0,1833.0,1099.8
+59,2023-02-04,Online,East,Hyderabad,Furniture,Furnishings,6,4771,0.0,28626.0,17175.6
+60,2023-07-25,Instore,South,Bangalore,Office Supplies,Storage,5,3836,0.0,19180.0,11508.0
+61,2023-03-22,Online,North,Chennai,Furniture,Chairs,14,2248,0.1,28324.8,18883.2
+62,2023-02-19,Instore,West,Delhi,Office Supplies,Paper,17,4783,0.15,69114.34999999999,48786.6
+63,2023-12-26,Instore,North,Pune,Office Supplies,Binders,3,4162,0.05,11861.699999999999,7491.599999999999
+64,2023-01-02,Online,East,Hyderabad,Furniture,Tables,17,4919,0.1,75260.7,50173.8
+65,2023-02-23,Online,South,Chennai,Furniture,Tables,2,2322,0.1,4179.6,2786.4
+66,2023-04-16,Online,East,Delhi,Office Supplies,Binders,18,1558,0.1,25239.600000000002,16826.399999999998
+67,2023-09-17,Instore,East,Delhi,Furniture,Tables,1,1558,0.15,1324.3,934.8
+68,2023-11-06,Online,South,Mumbai,Technology,Phones,5,337,0.15,1432.25,1011.0
+69,2023-07-10,Online,East,Bangalore,Furniture,Tables,6,4500,0.05,25650.0,16200.0
+70,2023-08-06,Instore,West,Chennai,Technology,Accessories,16,3645,0.15,49572.0,34992.0
+71,2023-02-13,Instore,South,Hyderabad,Furniture,Furnishings,3,866,0.0,2598.0,1558.8000000000002
+72,2023-06-11,Online,South,Hyderabad,Office Supplies,Storage,19,4899,0.05,88426.95,55848.6
+73,2023-07-21,Instore,South,Mumbai,Office Supplies,Paper,5,723,0.05,3434.25,2169.0
+74,2023-09-27,Online,South,Pune,Office Supplies,Binders,13,2496,0.1,29203.2,19468.8
+75,2023-12-17,Instore,West,Mumbai,Technology,Accessories,16,3844,0.0,61504.0,36902.4
+76,2023-10-31,Instore,South,Pune,Furniture,Furnishings,15,502,0.1,6777.0,4518.0
+77,2023-09-28,Online,South,Pune,Office Supplies,Storage,14,3487,0.05,46377.1,29290.799999999996
+78,2023-08-03,Instore,East,Chennai,Technology,Accessories,7,1846,0.1,11629.800000000001,7753.199999999999
+79,2023-09-09,Instore,North,Hyderabad,Furniture,Tables,6,2106,0.1,11372.4,7581.599999999999
+80,2023-07-09,Online,North,Hyderabad,Office Supplies,Storage,17,325,0.15,4696.25,3315.0
+81,2023-10-23,Instore,East,Chennai,Furniture,Tables,3,432,0.0,1296.0,777.5999999999999
+82,2023-08-01,Instore,North,Chennai,Technology,Laptops,2,4918,0.15,8360.6,5901.599999999999
+83,2023-07-27,Instore,South,Delhi,Technology,Laptops,9,2860,0.05,24453.0,15444.0
+84,2023-08-25,Online,North,Pune,Technology,Accessories,13,4012,0.0,52156.0,31293.6
+85,2023-12-04,Online,South,Pune,Furniture,Tables,6,2763,0.05,15749.099999999999,9946.8
+86,2023-02-22,Instore,North,Chennai,Office Supplies,Storage,9,442,0.1,3580.2000000000003,2386.7999999999997
+87,2023-10-07,Online,West,Pune,Technology,Laptops,2,667,0.15,1133.8999999999999,800.4
+88,2023-08-05,Online,West,Delhi,Office Supplies,Paper,6,4489,0.1,24240.600000000002,16160.400000000001
+89,2023-09-09,Online,West,Mumbai,Technology,Phones,12,1341,0.15,13678.199999999999,9655.2
+90,2023-07-07,Instore,North,Pune,Furniture,Furnishings,1,4949,0.15,4206.65,2969.4
+91,2023-02-10,Online,South,Delhi,Technology,Accessories,4,2226,0.1,8013.6,5342.4
+92,2023-06-06,Online,West,Delhi,Office Supplies,Paper,10,2419,0.05,22980.5,14513.999999999998
+93,2023-01-15,Online,East,Pune,Furniture,Furnishings,5,2576,0.0,12880.0,7728.0
+94,2023-10-28,Instore,West,Delhi,Technology,Accessories,17,1804,0.05,29134.6,18400.8
+95,2023-03-06,Online,North,Pune,Office Supplies,Paper,11,2835,0.1,28066.5,18711.0
+96,2023-12-11,Instore,South,Bangalore,Furniture,Furnishings,9,1452,0.05,12414.599999999999,7840.799999999999
+97,2023-11-23,Instore,South,Pune,Furniture,Chairs,5,3098,0.1,13941.0,9294.0
+98,2023-01-09,Instore,West,Pune,Furniture,Chairs,10,2336,0.05,22192.0,14016.0
+99,2023-12-10,Online,North,Mumbai,Technology,Phones,6,4870,0.1,26298.0,17532.0
+100,2023-05-09,Instore,West,Bangalore,Furniture,Furnishings,2,2197,0.0,4394.0,2636.4
+101,2023-05-16,Online,West,Delhi,Technology,Accessories,6,2826,0.1,15260.4,10173.599999999999
+102,2023-03-04,Online,East,Chennai,Technology,Accessories,1,2235,0.05,2123.25,1341.0
+103,2023-05-19,Online,East,Mumbai,Furniture,Tables,1,3268,0.0,3268.0,1960.8
+104,2023-03-22,Instore,North,Pune,Office Supplies,Binders,2,4812,0.1,8661.6,5774.4
+105,2023-06-12,Online,North,Chennai,Office Supplies,Paper,15,3428,0.15,43707.0,30851.999999999996
+106,2023-10-16,Instore,East,Bangalore,Furniture,Tables,19,2155,0.15,34803.25,24567.0
+107,2023-09-18,Instore,West,Delhi,Furniture,Furnishings,10,3119,0.05,29630.5,18714.0
+108,2023-08-19,Instore,South,Delhi,Office Supplies,Storage,12,2465,0.0,29580.0,17748.0
+109,2023-02-10,Online,West,Chennai,Furniture,Chairs,15,1839,0.15,23447.25,16550.999999999996
+110,2023-01-28,Online,West,Delhi,Furniture,Chairs,8,326,0.05,2477.6,1564.8
+111,2023-05-15,Online,South,Bangalore,Furniture,Tables,19,3733,0.15,60287.95,42556.2
+112,2023-07-20,Instore,West,Pune,Technology,Phones,14,3676,0.05,48890.799999999996,30878.399999999998
+113,2023-11-24,Online,East,Hyderabad,Technology,Phones,1,2054,0.05,1951.3,1232.3999999999999
+114,2023-09-25,Online,North,Delhi,Technology,Phones,9,401,0.15,3067.65,2165.4
+115,2023-02-02,Instore,East,Delhi,Furniture,Furnishings,11,585,0.1,5791.5,3861.0
+116,2023-02-17,Online,East,Pune,Technology,Phones,11,1154,0.15,10789.9,7616.4
+117,2023-03-03,Online,North,Hyderabad,Furniture,Furnishings,6,3772,0.15,19237.2,13579.199999999999
+118,2023-08-04,Online,West,Mumbai,Technology,Accessories,18,3320,0.1,53784.0,35856.0
+119,2023-10-20,Instore,North,Pune,Furniture,Tables,8,4622,0.0,36976.0,22185.6
+120,2023-04-09,Instore,North,Mumbai,Technology,Accessories,19,3589,0.15,57962.35,40914.6
+121,2023-06-21,Instore,North,Pune,Furniture,Chairs,16,3695,0.1,53208.0,35472.0
+122,2023-12-26,Instore,North,Delhi,Technology,Accessories,18,4489,0.05,76761.9,48481.200000000004
+123,2023-08-02,Online,East,Bangalore,Office Supplies,Binders,19,3535,0.0,67165.0,40299.0
+124,2023-02-04,Instore,North,Chennai,Office Supplies,Binders,19,2101,0.05,37923.049999999996,23951.399999999998
+125,2023-08-15,Online,East,Bangalore,Office Supplies,Storage,8,1032,0.0,8256.0,4953.599999999999
+126,2023-04-11,Online,East,Mumbai,Technology,Phones,8,3510,0.0,28080.0,16848.0
+127,2023-05-11,Instore,West,Pune,Technology,Laptops,3,2343,0.15,5974.65,4217.4
+128,2023-09-14,Instore,East,Delhi,Technology,Phones,14,1022,0.15,12161.8,8584.8
+129,2023-01-05,Online,West,Hyderabad,Technology,Phones,19,3895,0.0,74005.0,44403.0
+130,2023-08-06,Online,South,Bangalore,Office Supplies,Binders,1,3794,0.05,3604.2999999999997,2276.4
+131,2023-09-12,Online,South,Pune,Technology,Accessories,12,1755,0.0,21060.0,12636.0
+132,2023-12-25,Instore,West,Mumbai,Furniture,Tables,12,3777,0.05,43057.799999999996,27194.399999999998
+133,2023-10-10,Online,South,Bangalore,Office Supplies,Binders,14,4423,0.15,52633.7,37153.2
+134,2023-07-26,Online,North,Mumbai,Furniture,Tables,9,2799,0.05,23931.449999999997,15114.599999999999
+135,2023-01-15,Instore,South,Hyderabad,Office Supplies,Binders,11,2741,0.15,25628.35,18090.6
+136,2023-12-12,Instore,West,Hyderabad,Furniture,Tables,5,274,0.05,1301.5,822.0
+137,2023-02-11,Online,North,Pune,Office Supplies,Paper,6,2281,0.0,13686.0,8211.599999999999
+138,2023-06-28,Online,North,Pune,Office Supplies,Storage,10,541,0.0,5410.0,3245.9999999999995
+139,2023-03-04,Online,North,Delhi,Technology,Laptops,12,654,0.05,7455.599999999999,4708.799999999999
+140,2023-12-18,Instore,East,Mumbai,Furniture,Tables,14,4425,0.15,52657.5,37170.0
+141,2023-08-19,Online,West,Bangalore,Technology,Phones,4,4324,0.0,17296.0,10377.6
+142,2023-08-29,Instore,East,Pune,Furniture,Furnishings,7,1450,0.05,9642.5,6090.0
+143,2023-02-21,Online,West,Bangalore,Office Supplies,Paper,1,1985,0.15,1687.25,1191.0
+144,2023-04-06,Instore,North,Delhi,Technology,Accessories,17,4660,0.1,71298.0,47532.0
+145,2023-08-10,Online,North,Hyderabad,Office Supplies,Paper,9,2543,0.0,22887.0,13732.199999999999
+146,2023-08-19,Online,West,Chennai,Technology,Laptops,7,4426,0.05,29432.899999999998,18589.2
+147,2023-08-25,Instore,East,Bangalore,Technology,Laptops,6,2522,0.0,15132.0,9079.2
+148,2023-05-23,Online,North,Chennai,Furniture,Chairs,17,529,0.0,8993.0,5395.799999999999
+149,2023-06-20,Online,East,Hyderabad,Office Supplies,Storage,8,4262,0.0,34096.0,20457.6
+150,2023-01-29,Instore,North,Hyderabad,Office Supplies,Binders,8,3926,0.1,28267.2,18844.8
+151,2023-02-05,Instore,North,Pune,Office Supplies,Storage,10,600,0.1,5400.0,3600.0
+152,2023-01-13,Online,North,Bangalore,Office Supplies,Storage,14,4630,0.0,64820.0,38892.0
+153,2023-06-09,Instore,East,Bangalore,Office Supplies,Storage,18,3494,0.05,59747.399999999994,37735.200000000004
+154,2023-11-23,Instore,East,Bangalore,Office Supplies,Storage,10,814,0.0,8140.0,4884.0
+155,2023-07-06,Online,East,Chennai,Furniture,Tables,3,3183,0.05,9071.55,5729.4
+156,2023-08-31,Instore,North,Hyderabad,Technology,Accessories,17,3787,0.0,64379.0,38627.399999999994
+157,2023-03-27,Instore,South,Delhi,Office Supplies,Paper,16,692,0.05,10518.4,6643.2
+158,2023-10-11,Online,East,Hyderabad,Technology,Accessories,10,745,0.05,7077.5,4470.0
+159,2023-03-07,Online,South,Mumbai,Furniture,Tables,3,1013,0.15,2583.15,1823.3999999999999
+160,2023-06-19,Instore,West,Mumbai,Furniture,Tables,12,4992,0.15,50918.4,35942.399999999994
+161,2023-02-14,Online,South,Mumbai,Office Supplies,Binders,7,4635,0.0,32445.0,19467.0
+162,2023-03-03,Instore,West,Delhi,Technology,Phones,14,575,0.05,7647.5,4830.0
+163,2023-05-14,Instore,East,Mumbai,Office Supplies,Paper,16,904,0.0,14464.0,8678.4
+164,2023-10-11,Online,North,Hyderabad,Technology,Phones,4,2434,0.05,9249.199999999999,5841.599999999999
+165,2023-01-28,Instore,West,Bangalore,Technology,Laptops,7,1663,0.1,10476.9,6984.599999999999
+166,2023-04-18,Online,South,Delhi,Office Supplies,Paper,2,1084,0.1,1951.2,1300.8
+167,2023-02-13,Online,West,Pune,Technology,Laptops,9,3000,0.05,25650.0,16200.0
+168,2023-12-06,Online,East,Chennai,Furniture,Chairs,15,926,0.0,13890.0,8334.0
+169,2023-10-13,Instore,South,Mumbai,Office Supplies,Paper,10,2666,0.05,25327.0,15996.0
+170,2023-11-27,Online,North,Chennai,Technology,Accessories,6,1092,0.1,5896.8,3931.2
+171,2023-05-08,Instore,East,Bangalore,Office Supplies,Paper,2,1490,0.0,2980.0,1788.0
+172,2023-12-14,Online,East,Mumbai,Furniture,Chairs,3,1555,0.05,4431.75,2799.0
+173,2023-08-19,Online,South,Bangalore,Furniture,Furnishings,2,1183,0.15,2011.1,1419.6
+174,2023-07-09,Instore,West,Hyderabad,Furniture,Tables,18,4749,0.0,85482.0,51289.200000000004
+175,2023-08-13,Instore,South,Hyderabad,Furniture,Chairs,17,3311,0.0,56287.0,33772.2
+176,2023-10-10,Instore,West,Bangalore,Technology,Laptops,3,1791,0.15,4567.05,3223.7999999999997
+177,2023-05-01,Online,West,Chennai,Furniture,Chairs,1,1485,0.15,1262.25,891.0
+178,2023-04-26,Online,North,Mumbai,Furniture,Furnishings,16,1904,0.0,30464.0,18278.399999999998
+179,2023-08-21,Instore,West,Hyderabad,Furniture,Tables,4,4486,0.1,16149.6,10766.4
+180,2023-09-16,Instore,East,Hyderabad,Technology,Phones,19,4721,0.05,85214.05,53819.4
+181,2023-12-25,Instore,North,Hyderabad,Office Supplies,Storage,18,2603,0.05,44511.299999999996,28112.399999999998
+182,2023-07-17,Online,North,Mumbai,Technology,Laptops,13,3317,0.1,38808.9,25872.6
+183,2023-05-17,Instore,East,Pune,Technology,Laptops,13,4970,0.15,54918.5,38766.0
+184,2023-11-14,Online,West,Chennai,Technology,Laptops,9,1447,0.05,12371.849999999999,7813.799999999999
+185,2023-06-14,Instore,West,Chennai,Technology,Laptops,5,477,0.15,2027.25,1431.0
+186,2023-08-13,Instore,South,Mumbai,Office Supplies,Storage,17,1117,0.0,18989.0,11393.4
+187,2023-11-03,Instore,East,Hyderabad,Office Supplies,Binders,18,2553,0.05,43656.299999999996,27572.399999999998
+188,2023-08-22,Online,South,Bangalore,Technology,Accessories,12,228,0.1,2462.4,1641.6
+189,2023-06-21,Online,West,Mumbai,Technology,Laptops,2,1653,0.05,3140.7,1983.6
+190,2023-06-01,Online,North,Hyderabad,Technology,Phones,9,238,0.1,1927.8,1285.1999999999998
+191,2023-11-11,Online,East,Bangalore,Technology,Laptops,15,3355,0.05,47808.75,30195.0
+192,2023-06-09,Online,North,Hyderabad,Furniture,Tables,12,3711,0.15,37852.2,26719.199999999997
+193,2023-04-06,Instore,East,Delhi,Technology,Laptops,19,4865,0.15,78569.75,55461.0
+194,2023-08-21,Instore,South,Chennai,Furniture,Furnishings,17,992,0.15,14334.4,10118.4
+195,2023-06-29,Instore,East,Bangalore,Technology,Laptops,17,3876,0.0,65892.0,39535.2
+196,2023-04-23,Instore,North,Chennai,Office Supplies,Binders,7,4644,0.15,27631.8,19504.8
+197,2023-11-14,Instore,South,Mumbai,Office Supplies,Storage,14,726,0.0,10164.0,6098.4
+198,2023-02-21,Online,South,Pune,Office Supplies,Paper,6,1216,0.15,6201.599999999999,4377.6
+199,2023-09-25,Instore,North,Mumbai,Furniture,Chairs,2,783,0.1,1409.4,939.5999999999999
+200,2023-10-22,Online,South,Bangalore,Furniture,Tables,18,1589,0.1,25741.8,17161.2
+201,2023-04-23,Online,West,Bangalore,Furniture,Chairs,1,2243,0.05,2130.85,1345.8
+202,2023-04-11,Online,South,Pune,Office Supplies,Storage,9,2648,0.15,20257.2,14299.199999999999
+203,2023-04-23,Instore,West,Mumbai,Office Supplies,Paper,10,1135,0.15,9647.5,6810.0
+204,2023-03-22,Online,North,Chennai,Office Supplies,Paper,1,4244,0.05,4031.7999999999997,2546.4
+205,2023-07-06,Online,South,Pune,Office Supplies,Binders,7,2441,0.05,16232.65,10252.199999999999
+206,2023-04-23,Online,West,Mumbai,Office Supplies,Binders,15,3241,0.05,46184.25,29169.0
+207,2023-01-02,Online,South,Mumbai,Technology,Phones,3,834,0.05,2376.9,1501.1999999999998
+208,2023-05-10,Instore,South,Chennai,Technology,Accessories,9,915,0.15,6999.75,4941.0
+209,2023-08-08,Online,East,Chennai,Office Supplies,Binders,15,450,0.1,6075.0,4050.0
+210,2023-02-23,Instore,South,Chennai,Office Supplies,Binders,3,4309,0.1,11634.300000000001,7756.200000000001
+211,2023-12-09,Online,East,Pune,Technology,Phones,13,1466,0.05,18105.1,11434.800000000001
+212,2023-08-12,Instore,East,Pune,Furniture,Chairs,19,3865,0.05,69763.25,44061.0
+213,2023-08-13,Online,East,Hyderabad,Furniture,Chairs,3,3171,0.05,9037.35,5707.799999999999
+214,2023-05-06,Instore,North,Pune,Furniture,Tables,15,552,0.1,7452.0,4968.0
+215,2023-05-10,Instore,South,Chennai,Furniture,Furnishings,5,4811,0.15,20446.75,14433.0
+216,2023-02-22,Instore,South,Hyderabad,Office Supplies,Paper,19,4903,0.0,93157.0,55894.2
+217,2023-06-21,Instore,East,Delhi,Office Supplies,Binders,15,1641,0.15,20922.75,14768.999999999998
+218,2023-08-06,Instore,West,Hyderabad,Technology,Accessories,12,3914,0.0,46968.0,28180.800000000003
+219,2023-06-09,Instore,South,Delhi,Technology,Phones,3,3791,0.15,9667.05,6823.799999999999
+220,2023-07-17,Online,South,Hyderabad,Office Supplies,Binders,2,574,0.0,1148.0,688.8
+221,2023-09-04,Online,North,Chennai,Furniture,Tables,15,213,0.15,2715.75,1917.0
+222,2023-11-20,Online,North,Chennai,Office Supplies,Storage,6,3416,0.1,18446.4,12297.599999999999
+223,2023-07-22,Online,West,Chennai,Office Supplies,Storage,5,4556,0.1,20502.0,13668.0
+224,2023-07-03,Online,South,Pune,Furniture,Furnishings,15,3666,0.05,52240.5,32994.0
+225,2023-05-03,Online,North,Hyderabad,Office Supplies,Paper,10,3091,0.05,29364.5,18546.0
+226,2023-09-12,Instore,North,Mumbai,Technology,Phones,11,2934,0.0,32274.0,19364.399999999998
+227,2023-10-21,Online,North,Chennai,Furniture,Furnishings,15,2125,0.15,27093.75,19125.0
+228,2023-10-07,Online,West,Delhi,Office Supplies,Binders,2,1168,0.1,2102.4,1401.6
+229,2023-11-21,Online,East,Hyderabad,Furniture,Chairs,3,4493,0.0,13479.0,8087.4
+230,2023-04-08,Instore,West,Hyderabad,Furniture,Chairs,19,1429,0.15,23078.35,16290.6
+231,2023-07-17,Online,South,Hyderabad,Office Supplies,Storage,11,325,0.05,3396.25,2145.0
+232,2023-08-28,Instore,South,Chennai,Furniture,Furnishings,15,3449,0.1,46561.5,31041.0
+233,2023-05-24,Instore,South,Chennai,Technology,Laptops,13,4603,0.15,50863.15,35903.399999999994
+234,2023-04-07,Online,West,Pune,Technology,Laptops,1,1214,0.15,1031.8999999999999,728.4
+235,2023-07-20,Online,East,Delhi,Furniture,Furnishings,15,4073,0.0,61095.0,36656.99999999999
+236,2023-05-04,Instore,West,Mumbai,Technology,Laptops,18,4249,0.0,76482.0,45889.200000000004
+237,2023-07-06,Online,West,Pune,Technology,Phones,14,3272,0.1,41227.200000000004,27484.799999999996
+238,2023-11-22,Instore,South,Delhi,Furniture,Chairs,9,3873,0.05,33114.15,20914.199999999997
+239,2023-12-15,Online,West,Hyderabad,Office Supplies,Storage,9,3432,0.0,30888.0,18532.8
+240,2023-09-16,Online,West,Delhi,Furniture,Chairs,13,3430,0.0,44590.0,26754.0
+241,2023-05-28,Online,South,Delhi,Furniture,Tables,14,1867,0.05,24831.1,15682.800000000001
+242,2023-09-09,Online,North,Pune,Office Supplies,Paper,9,1050,0.0,9450.0,5670.0
+243,2023-12-12,Online,East,Hyderabad,Office Supplies,Storage,15,3347,0.05,47694.75,30122.999999999996
+244,2023-05-27,Online,East,Chennai,Technology,Phones,1,4600,0.15,3910.0,2760.0
+245,2023-05-28,Instore,South,Delhi,Office Supplies,Binders,11,3215,0.05,33596.75,21219.0
+246,2023-12-18,Instore,South,Pune,Office Supplies,Paper,3,4065,0.15,10365.75,7317.0
+247,2023-07-18,Online,West,Chennai,Furniture,Chairs,12,4599,0.0,55188.0,33112.8
+248,2023-11-04,Instore,South,Chennai,Technology,Accessories,16,2590,0.05,39368.0,24864.0
+249,2023-05-08,Online,East,Hyderabad,Technology,Accessories,13,220,0.1,2574.0,1716.0
+250,2023-02-08,Online,West,Hyderabad,Technology,Phones,4,914,0.1,3290.4,2193.6
+251,2023-12-04,Online,West,Pune,Furniture,Tables,19,1163,0.15,18782.45,13258.199999999999
+252,2023-12-26,Instore,South,Delhi,Technology,Phones,15,305,0.15,3888.75,2745.0
+253,2023-05-09,Instore,East,Chennai,Furniture,Chairs,4,2337,0.0,9348.0,5608.8
+254,2023-09-24,Instore,North,Delhi,Office Supplies,Storage,13,3854,0.1,45091.8,30061.2
+255,2023-05-31,Online,South,Mumbai,Furniture,Tables,4,1675,0.05,6365.0,4020.0
+256,2023-10-25,Online,South,Pune,Furniture,Tables,15,3138,0.0,47070.0,28242.0
+257,2023-04-09,Online,South,Delhi,Furniture,Tables,9,3297,0.0,29673.0,17803.8
+258,2023-09-20,Instore,North,Delhi,Furniture,Chairs,10,2831,0.15,24063.5,16986.0
+259,2023-09-09,Online,West,Chennai,Technology,Phones,4,4345,0.15,14773.0,10428.0
+260,2023-05-24,Instore,North,Mumbai,Technology,Laptops,18,3240,0.1,52488.0,34992.0
+261,2023-12-12,Online,South,Hyderabad,Technology,Laptops,1,830,0.0,830.0,498.0
+262,2023-04-22,Online,South,Hyderabad,Technology,Accessories,7,1746,0.05,11610.9,7333.199999999999
+263,2023-03-01,Online,North,Delhi,Furniture,Chairs,2,1543,0.1,2777.4,1851.6
+264,2023-01-02,Online,East,Chennai,Technology,Laptops,7,4208,0.0,29456.0,17673.6
+265,2023-10-31,Instore,West,Hyderabad,Office Supplies,Storage,4,1441,0.05,5475.8,3458.4
+266,2023-09-11,Online,East,Pune,Office Supplies,Paper,1,272,0.15,231.2,163.2
+267,2023-05-20,Instore,South,Chennai,Furniture,Furnishings,4,2004,0.0,8016.0,4809.599999999999
+268,2023-02-06,Online,South,Chennai,Furniture,Furnishings,8,1935,0.05,14706.0,9288.0
+269,2023-06-09,Instore,East,Chennai,Furniture,Tables,3,541,0.05,1541.85,973.8
+270,2023-01-09,Online,South,Chennai,Office Supplies,Binders,17,4074,0.05,65795.09999999999,41554.8
+271,2023-08-21,Online,East,Mumbai,Office Supplies,Binders,4,2068,0.0,8272.0,4963.2
+272,2023-04-09,Instore,West,Chennai,Technology,Laptops,16,3283,0.0,52528.0,31516.8
+273,2023-05-27,Instore,South,Hyderabad,Technology,Laptops,13,4643,0.1,54323.1,36215.399999999994
+274,2023-10-31,Instore,North,Hyderabad,Furniture,Chairs,6,4751,0.1,25655.4,17103.6
+275,2023-07-27,Instore,North,Delhi,Office Supplies,Binders,14,4776,0.1,60177.6,40118.4
+276,2023-05-11,Online,West,Pune,Furniture,Chairs,2,2696,0.1,4852.8,3235.2
+277,2023-06-01,Online,South,Bangalore,Technology,Laptops,4,4606,0.05,17502.8,11054.4
+278,2023-02-23,Instore,East,Mumbai,Technology,Laptops,5,443,0.05,2104.25,1329.0
+279,2023-04-30,Instore,South,Pune,Office Supplies,Binders,18,2026,0.05,34644.6,21880.8
+280,2023-06-10,Instore,South,Mumbai,Office Supplies,Binders,3,4119,0.1,11121.300000000001,7414.200000000001
+281,2023-04-26,Instore,South,Chennai,Technology,Phones,3,4425,0.1,11947.5,7965.0
+282,2023-03-16,Instore,North,Chennai,Office Supplies,Binders,2,992,0.0,1984.0,1190.3999999999999
+283,2023-04-23,Instore,South,Hyderabad,Technology,Laptops,1,1333,0.15,1133.05,799.8
+284,2023-04-14,Online,South,Hyderabad,Technology,Accessories,9,1248,0.0,11232.0,6739.2
+285,2023-12-06,Instore,North,Pune,Office Supplies,Paper,15,4423,0.15,56393.25,39806.99999999999
+286,2023-09-11,Online,South,Delhi,Office Supplies,Paper,6,2919,0.0,17514.0,10508.4
+287,2023-08-15,Online,South,Pune,Technology,Accessories,19,2153,0.05,38861.65,24544.2
+288,2023-04-22,Online,North,Bangalore,Technology,Laptops,15,656,0.1,8856.0,5903.999999999999
+289,2023-04-09,Instore,West,Chennai,Furniture,Chairs,14,1082,0.1,13633.2,9088.8
+290,2023-06-02,Instore,West,Hyderabad,Furniture,Furnishings,8,2348,0.1,16905.600000000002,11270.4
+291,2023-12-15,Online,South,Hyderabad,Office Supplies,Storage,18,1708,0.15,26132.399999999998,18446.399999999998
+292,2023-12-04,Instore,North,Pune,Technology,Accessories,14,1964,0.0,27496.0,16497.6
+293,2023-07-13,Online,South,Hyderabad,Technology,Laptops,6,2908,0.05,16575.6,10468.8
+294,2023-11-06,Online,West,Chennai,Furniture,Chairs,18,2585,0.0,46530.0,27918.0
+295,2023-06-12,Online,North,Chennai,Furniture,Furnishings,17,4995,0.1,76423.5,50949.0
+296,2023-07-27,Instore,West,Delhi,Technology,Phones,4,745,0.15,2533.0,1788.0
+297,2023-06-18,Instore,North,Mumbai,Technology,Phones,6,2801,0.0,16806.0,10083.599999999999
+298,2023-06-10,Instore,West,Hyderabad,Furniture,Chairs,9,624,0.0,5616.0,3369.6
+299,2023-03-09,Instore,West,Hyderabad,Furniture,Tables,18,4097,0.15,62684.1,44247.6
+300,2023-10-16,Instore,West,Mumbai,Technology,Accessories,2,975,0.1,1755.0,1170.0
